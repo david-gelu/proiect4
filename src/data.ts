@@ -47,12 +47,17 @@ export const skills = [
   'Prisma',
   'NextAuth',
   'MongoDB',
-  'GitHub / Gitlab',
+  'PostgreSQL',
+  'SQLite',
+  'REST API design',
+  'Git / GitHub / GitLab',
+  'Postman',
+  'Docker',
+  'Agile / Jira / Confluence',
 ]
 
 export const education = [
   'Bachelor\'s Degree – Marketing, Faculty of Economic Sciences and Business Administration (2022 – 2025)',
-  'Introduction to MongoDB – 2024',
   'Front-End Web Design Certification (ANC Accredited) – IT School (2019)',
 ]
 
@@ -61,7 +66,7 @@ export const personalSkills = [
   { skill: 'Clean and maintainable code', icon: 'fa-code' },
   { skill: 'Team collaboration', icon: 'fa-people-group' },
   { skill: 'Adaptability and fast learning', icon: 'fa-bolt' },
-  { skill: 'Ownership and responsibility', icon: 'fa-check' },
+  { skill: 'Ownership and responsibility', icon: 'fa-shield-halved' },
 ]
 
 export const languages = [
@@ -73,11 +78,13 @@ export const workExperience = [
   {
     title: 'Software Developer — Everseen Limited (Sep 2020 – Present)',
     items: [
-      'Developed and maintained a real-time analytics dashboard using React, TypeScript, Node.js, and MongoDB, serving enterprise clients across multiple regions.',
-      'Built and maintained a library of reusable UI components used across the platform, reducing development time and improving consistency.',
-      'Optimized rendering performance and front-end load times, contributing to measurably smoother user experience across data-heavy views.',
+      'Concurrently developed and maintained multiple enterprise-grade React/TypeScript/Node.js/MongoDB applications, including real-time analytics dashboards and a cross-platform PWA installable on desktop, tablet, and mobile — supporting media viewing, user annotations, backend-triggered actions, and data export capabilities across different business contexts.',
+      'Refactored legacy processing pipeline, reducing export generation time from ~10 minutes to under 20 seconds — a 97% performance improvement.',
+      'Built a reusable UI component library adopted across the platform, cutting new-feature development time and reducing UI inconsistencies across teams.',
+      'Optimized front-end rendering and load times on data-heavy views through code-splitting and memoization, improving perceived performance on core dashboard screens.',
       'Collaborated closely with UX/UI designers in a cross-functional team of 3–5 developers to deliver responsive, user-focused interfaces.',
-      'Worked in an Agile environment using Jira, Confluence, and GitLab — participating in sprint planning and code reviews.',
+      'Worked in an Agile environment using Jira, Confluence, and GitLab — managing feature branches, rebasing, opening merge requests, and conducting code reviews as part of sprint planning and delivery.',
+      'Tested and validated API routes using Postman, and containerized development environments with Docker to ensure consistent setups across the team',
     ],
   },
   {

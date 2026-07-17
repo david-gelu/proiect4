@@ -36,13 +36,8 @@ const App = () => {
       {/* ── HEADER ── */}
       <div className="cv-header">
         <div className="cv-header__name">David Gelu-Fanel</div>
-        <div className="cv-header__title">FULL-STACK DEVELOPER</div>
-        <div className="cv-header__summary">
-          Full-Stack Developer with 4+ years of experience building real-time analytics dashboards
-          and scalable web applications using React, TypeScript, and Node.js. Focused on performance
-          optimization, reusable component systems, and clean architecture. Experienced in Agile
-          teams of 3–6 developers.
-        </div>
+        <div className="cv-header__title">SOFTWARE DEVELOPER</div>
+
         <div className="cv-header__contacts">
           {contacts.map((c, i) => (
             <div className="cv-contact-item" key={i}>
@@ -64,14 +59,22 @@ const App = () => {
 
         {/* SIDEBAR */}
         <aside className="cv-sidebar">
-          <div className="cv-section-title">Technical Skills</div>
-          {skills.map((skill, i) => (
-            <div className="cv-skill-item" key={i}>
-              <span className="cv-skill-dot" />
-              {skill}
-            </div>
-          ))}
+          <div className="cv-section-title">Summary</div>
+          <div className="cv-header__summary">
+            Software Developer with 4+ years of experience building real-time analytics dashboards and scalable web applications using React, TypeScript,
+            Node.js and MongoDB. Focused on performance optimization, reusable component systems, API integration and clean, maintainable architecture.
+            Experienced in Agile teams of 3–6 developers.
+          </div>
 
+          <div className="cv-section-title">Technical Skills</div>
+          <div className="cv-skill-items">
+            {skills.map((skill, i) => (
+              <div className="cv-skill-item" key={i}>
+                <span className="cv-skill-dot" />
+                {skill}
+              </div>
+            ))}
+          </div>
           <div className="cv-section-title" style={{ marginTop: '0.5rem' }}>Education</div>
           <div className="cv-edu-item">
             <div className="cv-edu-degree">Bachelor's Degree — Marketing</div>
@@ -96,7 +99,7 @@ const App = () => {
 
           <div className="cv-section-title">Languages</div>
           {languages.map((lang, i) => (
-            <div className="cv-lang-item" key={i}>{lang}</div>
+            <div className={`cv-lang-item ${i === languages.length - 1 ? 'last' : ''}`} key={i}>{lang}</div>
           ))}
 
           <div className="cv-section-title">Personal Skills</div>

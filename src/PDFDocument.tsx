@@ -72,19 +72,19 @@ const s = StyleSheet.create({
     marginTop: -MINI_HEADER_HEIGHT,
   },
   hName: { fontSize: 20, fontWeight: 'bold', color: C.white, marginBottom: 3 },
-  hTitle: { fontSize: 11, color: C.greenPale, letterSpacing: 1.5, marginBottom: 8 },
-  hSummary: { fontSize: 10.5, color: C.greenSummary, lineHeight: 1.6, marginBottom: 10, maxWidth: 420 },
-  hContacts: { flexDirection: 'row', flexWrap: 'wrap' },
+  hTitle: { fontSize: 11, color: C.greenPale, letterSpacing: 1.5, marginBottom: 8, textWeight: 'bold' },
+  hSummary: { fontSize: 10.5, lineHeight: 1.6, marginBottom: 10, textWeight: 'bold' },
+  hContacts: { flexDirection: 'row', flexWrap: 'wrap', gap: 10 },
   hContactItem: { flexDirection: 'row', alignItems: 'center', marginRight: 14, marginBottom: 2 },
   hContactDot: { width: 4, height: 4, borderRadius: 2, backgroundColor: C.greenLight, marginRight: 4 },
-  hContactText: { fontSize: 10.5, color: C.greenPale, textDecoration: 'none' },
+  hContactText: { fontSize: 10.5, textDecoration: 'none', fontWeight: 'bold', color: C.white },
 
   // ── Body ─────────────────────────────────────────────────────────────
   body: { flexDirection: 'row' },
 
   // ── Sidebar ───────────────────────────────────────────────────────────
   sidebar: {
-    width: 150,
+    width: 200,
     backgroundColor: C.sidebarBg,
     padding: '14 12',
     borderRight: `0.5px solid ${C.border}`,
@@ -96,7 +96,7 @@ const s = StyleSheet.create({
   },
   firstSection: { marginTop: 0 },
 
-  skillItem: { flexDirection: 'row', alignItems: 'center', marginBottom: 2 },
+  skillItem: { flexDirection: 'row', alignItems: 'center', marginBottom: 2, marginRight: 6 },
   skillDot: { width: 4, height: 4, borderRadius: 2, backgroundColor: C.green, marginRight: 5 },
   skillText: { fontSize: 10.5, color: C.textMid },
 
@@ -111,7 +111,7 @@ const s = StyleSheet.create({
   langItem: { fontSize: 10.5, color: C.textMid, marginBottom: 2 },
 
   pskillItem: { flexDirection: 'row', alignItems: 'center', marginBottom: 2 },
-  pskillDot: { width: 4, height: 4, borderRadius: 2, backgroundColor: C.greenLight, marginRight: 5 },
+  pskillDot: { width: 4, height: 4, borderRadius: 2, backgroundColor: C.green, marginRight: 5 },
   pskillText: { fontSize: 10.5, color: C.textMid },
 
   // ── Main ──────────────────────────────────────────────────────────────
@@ -157,21 +157,17 @@ const PDFDocument = () => (
       {/* Mini-header fixed — pe p.1 e acoperit de header-ul real,
           pe p.2+ e vizibil în spațiul paddingTop al paginii */}
       <View style={s.miniHeader} fixed>
-        <Text style={s.miniName}>David Gelu-Fanel</Text>
+        <Text style={s.miniName}>David Gelu - Fanel</Text>
         <Text style={s.miniSep}>·</Text>
-        <Text style={s.miniTitle}>FULL-STACK DEVELOPER</Text>
+        <Text style={s.miniTitle}>SOFTWARE DEVELOPER</Text>
       </View>
 
       {/* Header complet — marginTop negativ îl urcă peste paddingTop,
           acoperind mini-header-ul pe prima pagină */}
       <View style={s.header}>
-        <Text style={s.hName}>David Gelu-Fanel</Text>
-        <Text style={s.hTitle}>FULL-STACK DEVELOPER</Text>
-        <Text style={s.hSummary}>
-          Full-Stack Developer with 4+ years of experience building real-time analytics dashboards
-          and scalable web applications using React, TypeScript, and Node.js. Focused on performance
-          optimization, reusable component systems, and clean architecture.
-        </Text>
+        <Text style={s.hName}>David Gelu - Fanel</Text>
+        <Text style={s.hTitle}>SOFTWARE DEVELOPER</Text>
+
         <View style={s.hContacts}>
           {contacts.map((c, i) => (
             <View key={i} style={s.hContactItem}>
@@ -189,13 +185,24 @@ const PDFDocument = () => (
       <View style={s.body}>
 
         <View style={s.sidebar} >
+          <Text style={[s.sectionTitle, s.firstSection]}>Summary</Text>
+          <View style={{ marginTop: 4, display: 'flex', flexDirection: 'row', flexWrap: 'wrap' }} >
+            <Text style={s.hSummary}>
+              Software Developer with 4+ years of experience building real-time analytics dashboards and scalable web applications using React, TypeScript,
+              Node.js and MongoDB. Focused on performance optimization, reusable component systems, API integration and clean, maintainable architecture.
+              Experienced in Agile teams of 3–6 developers.
+            </Text>
+          </View>
+
           <Text style={[s.sectionTitle, s.firstSection]}>Technical Skills</Text>
-          {skills.map((skill, i) => (
-            <View key={i} style={s.skillItem}>
-              <View style={s.skillDot} />
-              <Text style={s.skillText}>{skill}</Text>
-            </View>
-          ))}
+          <View style={{ marginTop: 4, display: 'flex', flexDirection: 'row', flexWrap: 'wrap' }} >
+            {skills.map((skill, i) => (
+              <View key={i} style={s.skillItem}>
+                <View style={s.skillDot} />
+                <Text style={s.skillText}>{skill}</Text>
+              </View>
+            ))}
+          </View>
 
           <Text style={s.sectionTitle}>Education</Text>
           <Text style={s.eduDegree}>Bachelor's Degree — Marketing</Text>

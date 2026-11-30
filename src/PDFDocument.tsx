@@ -1,10 +1,5 @@
 import { Document, Page, Text, View, StyleSheet, Font, Link } from '@react-pdf/renderer';
 import { certifications, contacts, languages, personalSkills, skills, workExperience } from './data';
-import {
-  faMapMarker, faMobile, faEnvelope, faLink, faCheck
-} from '@fortawesome/free-solid-svg-icons';
-import { faGithub, faLinkedin } from '@fortawesome/free-brands-svg-icons';
-import FontAwesomeIcon from './components/FontAwesomeIcon';
 import { Buffer as BufferType } from 'buffer';
 
 declare global { interface Window { Buffer: typeof BufferType; } }

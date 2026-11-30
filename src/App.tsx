@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { pdf } from '@react-pdf/renderer';
 import './App.css';
-import { certifications, contacts, education, languages, personalSkills, skills, workExperience } from './data';
+import { certifications, contacts, languages, personalSkills, skills, workExperience } from './data';
 import PDFDocument from './PDFDocument';
 
 const App = () => {

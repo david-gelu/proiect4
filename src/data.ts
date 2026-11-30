@@ -78,7 +78,7 @@ export const workExperience = [
   {
     title: 'Software Developer — Everseen Limited (Sep 2020 – Present)',
     items: [
-      'Concurrently developed and maintained multiple enterprise-grade React/TypeScript/Node.js/MongoDB applications, including real-time analytics dashboards and a cross-platform PWA installable on desktop, tablet, and mobile — supporting media viewing, user annotations, backend-triggered actions, and data export capabilities across different business contexts.',
+      'Concurrently developed and maintained multiple enterprise-grade React / Typescript / Node.js / MongoDB / PostgreSQL applications, including real-time analytics dashboards and a cross-platform PWA installable on desktop, tablet, and mobile — supporting media viewing, user annotations, backend-triggered actions, and data export capabilities across different business contexts.',
       'Refactored legacy processing pipeline, reducing export generation time from ~10 minutes to under 20 seconds — a 97% performance improvement.',
       'Built a reusable UI component library adopted across the platform, cutting new-feature development time and reducing UI inconsistencies across teams.',
       'Optimized front-end rendering and load times on data-heavy views through code-splitting and memoization, improving perceived performance on core dashboard screens.',
